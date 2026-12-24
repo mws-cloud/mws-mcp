@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "mws-mcp",
+  "displayName": "MWS Deploy MCP",
+  "version": "0.3.1",
+  "description": "Customer MCP for MWS Deploy: apps, DNS, invoices, tickets, WordPress. OAuth. Never charges a card.",
+  "homepage": "https://mws.co.il/developers/",
+  "repository": "https://github.com/mws-cloud/mws-mcp",
+  "license": "MIT"
+}
